@@ -6,3 +6,4 @@ override_dh_installsystemd:
 override_dh_installudev:
 	dh_installudev -prsetup-config-aic8800-ttyas1 --name=aic8800-reset-ttyas1 --priority=99
 	dh_installudev -prsetup-config-aic8800-ttys1 --name=aic8800-reset-ttys1 --priority=99
+	dh_installudev -prsetup-config-aic8800-ttys4 --name=aic8800-reset-ttys4 --priority=99

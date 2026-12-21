@@ -75,6 +75,17 @@ Replaces: rsetup-config-hciattach-ttys1 (<< 0.4.0)
 Description: Radxa system config - Attach AIC8800 Bluetooth on /dev/ttyS1
  This package attaches AIC8800 Bluetooth on /dev/ttyS1 on boot.
 
+Package: rsetup-config-aic8800-ttys4
+Architecture: all
+Section: admin
+Priority: standard
+Depends: rsetup (= ${binary:Version}),
+         aicrf-test,
+         bluez,
+         ${misc:Depends},
+Description: Radxa system config - Attach AIC8800 Bluetooth on /dev/ttyS4
+ This package attaches AIC8800 Bluetooth on /dev/ttyS4 on boot.
+
 Package: rsetup-config-rgb0-rainbow
 Architecture: all
 Section: admin

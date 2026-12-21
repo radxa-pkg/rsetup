@@ -1,0 +1,2 @@
+# The SDIO driver loads the Bluetooth firmware before registering the Wi-Fi interface.
+ACTION=="add", SUBSYSTEM=="net", ENV{DEVTYPE}=="wlan", ENV{ID_NET_DRIVER}=="aicwf_sdio", TAG+="systemd", ENV{SYSTEMD_WANTS}+="rsetup-aic8800-reset@ttyS4.service"
